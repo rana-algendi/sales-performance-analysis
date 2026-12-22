@@ -2,7 +2,7 @@
 
 An end-to-end analysis of 2,823 order lines: data cleaning in Power Query, a fact table linked to a date table, DAX measures, and an interactive Power BI dashboard. An Excel workbook with the same analysis and a written PDF report are included.
 
-![Executive overview](images/01_overview.png)
+![Executive overview](images/01_Executive_Overview.png)
 
 ## Key results
 
@@ -94,15 +94,15 @@ Customer Rank Asc = RANKX(ALL('sales_data_sample'[CUSTOMERNAME]), [Total Sales],
 
 **Geographic and pricing**
 
-![Geographic and pricing](images/02_geographic_pricing.png)
+![Geographic and pricing](images/03_Geographic_and_Pricing.png)
 
 **Deal size and orders**
 
-![Deal size and orders](images/03_deal_size.png)
+![Deal size and orders](images/02_Deal_Size_and_Orders.png)
 
 **Top 5 and lowest 5 customers**
 
-![Customer value analysis](images/04_customer_value.png)
+![Customer value analysis](images/06_Customer_Value_Analysis.png)
 
 ## How to use
 
