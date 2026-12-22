@@ -2,7 +2,7 @@
 
 An end-to-end analysis of 2,823 order lines: data cleaning in Power Query, a fact table linked to a date table, DAX measures, and an interactive Power BI dashboard. An Excel workbook with the same analysis and a written PDF report are included.
 
-![Executive overview](images/01_overview.png)
+![Executive overview](images/01_Executive_Overview.png)
 
 ## Key results
 
